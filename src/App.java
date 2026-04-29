@@ -56,9 +56,14 @@ public class App {
         if (opcion == 8){
             System.out.println("Ingresa el numero a buscar en el arreglo ordenado:");
             int mit = lector.nextInt();
+            int[] datosOrdenados = {1, 2, 3, 4, 5, 6, 7, 8, 9};
             Logaritmica logaritmica = new Logaritmica();
-            logaritmica.busquedaBinaria(datos, 5 );
-            System.out.println("El numero " + mit + " se encuentra en el arreglo: " + logaritmica.busquedaBinaria(datos, mit));
+            int resultado = logaritmica.busquedaBinaria(datosOrdenados,mit);
+            if (resultado != -1) {
+                System.out.println("El numero " + mit + " se encuentra en el índice: " + resultado);
+            } else {
+                System.out.println("El numero " + mit + " NO se encuentra en el arreglo.");
+            }
         }
          else {
             System.out.println("Opcion no valida");
